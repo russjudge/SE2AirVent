@@ -1,0 +1,14 @@
+{
+  "$Bundles": {},
+  "$Type": "VRage:Keen.VRage.Core.Render.Materials.Templates.ColorIndicatorMaterialDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b30021",
+    "DefaultState": "394d2de7-637d-4c16-bde0-51261fc40e00",
+    "PinTextures": false,
+    "Color": {
+      "PackedValue": 4278238975
+    },
+    "Emissivity": 20,
+    "AnimationParameters": null
+  }
+}

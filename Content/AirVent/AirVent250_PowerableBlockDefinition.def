@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b30008",
+    "UIData": {
+      "Name": "Air Vent",
+      "Icon": "{G}a1c7e5d2-3b94-4e6f-9a08-7f25d1b30043"
+    },
+    "MountPointGeneratorSettings": {
+      "Directions": "Backward, Left, Right, Up, Down"
+    },
+    "Density": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b3000b",
+    "Recipe": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b3000a",
+    "RecipeEfficiency": "30e09afc-4437-49fe-aff5-54553d05d3c4",
+    "BlockKind": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b30001",
+    "PCU": 25,
+    "ConsumedResource": {
+      "Type": "bcded093-f5c0-4997-af3a-a6fbd853ad66",
+      "Amount": 0.1
+    }
+  }
+}

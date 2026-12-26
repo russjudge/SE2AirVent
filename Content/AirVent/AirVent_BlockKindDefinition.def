@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b30001",
+    "Name": "Air Vent",
+    "Description": "Fills a sealed room with air from the oxygen tanks on its conveyors, or empties it again and puts the air back into them. The fan must look into the room; the control panel is under it; the large conveyor port is on the opposite side. The room has to be airtight: fully welded blocks and rock all round. Light: red - off, unbuilt or no power; yellow - the room leaks; blue - no air, or being emptied; green - full of air. While the light is yellow, lines lead from the vent to each leak. Needs 100 W. Half a block deep: the space in front of the fan is free.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b38050",
+        "Value": "a1c7e5d2-3b94-4e6f-9a08-7f25d1b30002"
+      }
+    ]
+  }
+}
